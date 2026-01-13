@@ -1,0 +1,65 @@
+body {
+    font-family: initial;
+    background: lightskyblue;
+}
+
+h1 {
+    text-align: center;
+    font-weight: 100px;
+    font-size: 36px;
+}
+
+.Tulisan_Login {
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 24px;
+}
+
+.Kotak_Login {
+    width: 350px;
+    background: whitesmoke;
+    margin: 150px auto;
+    padding: 30px 20px;
+    border-radius: 20px;
+}
+
+label {
+    font-size: 15px;
+}
+
+.text {
+    text-decoration: black;
+}
+
+.Form_Login {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 10px;
+    font-size: 13px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+.Tombol_login {
+    background: limegreen;
+    color: white;
+    font-size: 15px;
+    width: 100%;
+    border: none;
+    border-radius: 4px;
+    padding: 5px 20px;
+}
+input:hover {
+    color: black;
+    text-decoration: underline;
+}
+
+.link {
+    color: white;
+    text-decoration: none;
+    font-size: 10px;
+}
+
+a:hover {
+    color:darkblue;
+}
